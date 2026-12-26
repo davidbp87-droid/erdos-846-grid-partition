@@ -1,0 +1,14 @@
+4 2 status 0 0.0 s
+5 2 status 2 0.12 s
+5 3 status 0 0.2 s
+6 3 status 2 44.62 s
+6 4 status 0 0.03 s
+PASS
+witness m=4 k=2 mono triples=0 OK
+witness m=5 k=3 mono triples=0 OK
+witness m=6 k=4 mono triples=0 OK
+witness m=7 k=4 mono triples=0 OK
+negative controls OK
+PASS
+alt backtrack m=5 k=2 triples=152 feasible=0 nodes=10
+alt backtrack m=6 k=3 triples=372 feasible=0 nodes=161547
