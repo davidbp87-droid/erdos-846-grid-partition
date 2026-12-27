@@ -10,7 +10,15 @@ counts largest no-three-in-line subsets, a different function.
 Let m(k) be the largest m such that the m x m grid can be partitioned
 into k sets with no three collinear. Then:
 m(2)=4 and m(3)=5 exactly; m(4)>=7 (explicit 7x7 4-coloring witness in
-data/table.json; m(4) not determined, 8x8 not decided here).
+data/table.json). Update (2026-12-27): the Erdős Problem a Day review
+(db8own) reports an explicit partition of the 8x8 grid into four
+no-three-in-line sets, so m(4)=8, the most the row-counting bound
+allows (each colour appears at most twice in each row, so a row of
+an m x m grid partitioned into 4 such sets has m<=8). The 8x8
+witness is cited to that review; it is not reproduced in this
+repository (our own searches did not find one), so m(4)=8 here rests
+on the reviewer's rows plus the row-counting bound. These finite
+grid values do not bear on problem #846 itself.
 Infeasibility of (m,k)=(5,2) and (6,3) is ILP solver-trusted (HiGHS) and
 independently confirmed by a C backtracking search (code/alt846.c:
 feasible=0 for both, 161547 nodes for (6,3)).

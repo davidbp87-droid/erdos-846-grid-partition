@@ -4,7 +4,9 @@ Claim (partial result, exact finite computation): the largest m such that
 the m x m grid partitions into k no-three-collinear sets satisfies
 m(2)=4 and m(3)=5 exactly (ILP infeasibility solver-trusted and
 independently confirmed by C backtracking), and m(4)>=7 by an explicit
-witness; m(4) is not determined. #846 in substance was disproved in 2026
+witness. Update 2026-12-27: review db8own reports an 8x8 partition
+into four no-three-in-line sets, hence m(4)=8 by the row-counting
+bound; that witness is cited to the reviewer, not reproduced here. #846 in substance was disproved in 2026
 (Putterman-Sawhney-Valiant); this finite table is not a complete solution
 and not prize-eligible.
 
